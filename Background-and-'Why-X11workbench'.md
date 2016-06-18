@@ -30,5 +30,5 @@ And so it goes, the need for a kind of 'Developer Studio' IDE, except that it wo
 
 Yes, some re-writes would be necessary for existing applications.  But I believe that by making it POSSIBLE to do EASILY, then people WILL do it.
 
-And THIS is the reasoning behind the X11workbench:  to make an IDE that *I* would want to use, in hopes that others will, too.
+And THIS is the reasoning behind the X11workbench:  to make an IDE that **I** would want to use, in hopes that others will, too.
 
