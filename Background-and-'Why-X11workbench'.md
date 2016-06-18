@@ -8,6 +8,13 @@ Microsoft's current direction for Windows&trade;, deviating from the HIGHLY succ
 
 Additionally, I am somewhat frustrated with editing tools on X11-based systems.  Editors like 'pluma' and 'gedit' both lack some of the IMPORTANT aesthetics that I want.  Fortunately, their features DO make them useful, and so I have been using them.  But they're NOT integrated with the build system, nor the debugging system.  And some artifacts (like extra white space at the ends of lines) are just irritating.
 
+# Language Choice
+
+This project uses the 'C' programming language.  It was chosen for several reasons:
+* Compatibility - nearly every operating system and CPU architecture has a C compiler available
+* Popularity - the TIOBE index usually shows the C language as being the most popular, particularly when you add both 'C' and 'C++' together.  This is a fair comparison to Java, which usually shows up as the most popular on its own.
+* Simplicity - The biggest problem with 'object-oriented' code is 'object-hell'.  You don't need to start with 'Universe' to get to 'atom', diving through EVERY POSSIBLE COLLECTION along the way.  THAT kind of coding is inefficient, and also hard to use.  Simple C language API functions and structures scale well.  And if you really NEED all of that "collection nonsense", write a wrapper.  That's what '.Net' is, by the way... (and you can have all of the inefficiency that comes with it)
+
 
 # Needs
 
