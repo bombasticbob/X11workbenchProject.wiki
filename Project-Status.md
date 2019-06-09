@@ -2,7 +2,7 @@
 
 * lots of updates, anti-alias for X11 legacy fonts being a major one, as well as the use of a new 'WB_FONT' type for anything involving fonts.  This allows adding 'Xft' library (true type fonts) support in the near future.
 * Still a LOT of performance problems with anti-alias and remote X11, so you should turn it off using --no-antialias until I implement features that either turn it off automatically, or make it work well enough to use.<br>
-&nbsp;&nbsp;Of course, at this time, the editor can't safe files and so it doesn't really matter...
+Of course, at this time, the editor can't safe files and so it doesn't really matter...
 * A few problems with scroll bars on Linux, specifically when running in a VM.
 * Better CPU utilization friendliness.  Accelerated response times to groups of events.
 * MULTI-CORE MAKE!  The configure script checks for multiple cores, invokes 'make' using '-j N' where 'N' is the number of cores you have.  I might consider multiplying it by some factor with a minimum of 2, and also adding a configure option to disable it.  My experience shows that 2 threads are slightly faster on single core boxen.
