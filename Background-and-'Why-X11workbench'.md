@@ -2,11 +2,13 @@
 
 At the moment, there is no real open source toolkit and framework for writing X11 applications that is truly cross-platform, specifically one that has the 'ease of use' of the Microsoft&reg; DevStudio&trade; 'wizards' and code editing tools.  And don't even get me started on WHY you don't want to use VS Code&trade;, beginnning with the fact it's written with NodeJS and ending with the fact that it's STILL all "2D FLATTY FLATSO McFLATFACE".
 
-Because of this lack, I believe that open source development for POSIX systems (in particular, Linux) has been hampered, slowed down, discouraged, and so on.
+And yet, the tools that ARE out there, like IntelliJ and Eclipse (both written in Java), are cumbersome, slow, piggy with resources, and so on.  I want to be able to work on an EMBEDDED system, particularly a headless one, using a GUI toolkit to edit things and debug them as an integrated environment.  And an embedded system typically has a VERY small amount of RAM and not a whole lot of available disk space, and maybe even NO swap!
 
-Microsoft's current direction for Windows&trade;, deviating from the HIGHLY successful Windows '95 through XP, and also 7, is further reason to explore OTHER directions for development tools.
+Because of this lack, I believe that open source development for POSIX systems (in particular, Linux) has been inadvertently hampered, slowed down, discouraged, and so on.
 
-Additionally, I am somewhat frustrated with editing tools on X11-based systems.  Editors like 'pluma' and 'gedit' both lack some of the IMPORTANT aesthetics that I want.  Fortunately, their features DO make them useful, and so I have been using them.  But they're NOT integrated with the build system, nor the debugging system.  And some artifacts (like extra white space at the ends of lines) are just irritating.
+Microsoft's current direction for Windows&trade;, deviating from the HIGHLY successful Windows '95 through XP, and also 7, with their LATEST product offerings and built-in feature creep, is further reason to explore OTHER directions for development tools.  In other words, Microsoft's Windows&trade; operating system is DOOMED.  But this eventual doom is staved off by a LACK of developer tools (and familiar cross-platform toolkits) for developers.
+
+Additionally, I am somewhat frustrated with several editing tools on X11-based systems.  Editors like 'pluma' and 'gedit' both lack some of the IMPORTANT aesthetics that I want.  Fortunately, their features DO make them useful, and so I have been using them.  But they're NOT integrated with the build system, nor the debugging system.  And some artifacts (like extra white space at the ends of lines) are just irritating.
 
 # Language Choice
 
