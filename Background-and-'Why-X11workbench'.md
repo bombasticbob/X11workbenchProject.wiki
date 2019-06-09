@@ -1,6 +1,6 @@
 # Background
 
-At the moment, there is no real open source toolkit and framework for writing X11 applications that is truly cross-platform, specifically one that has the 'ease of use' of the Microsoft&reg; DevStudio&trade; 'wizards' and code editing tools.
+At the moment, there is no real open source toolkit and framework for writing X11 applications that is truly cross-platform, specifically one that has the 'ease of use' of the Microsoft&reg; DevStudio&trade; 'wizards' and code editing tools.  And don't even get me started on WHY you don't want to use VS Code&trade;, beginnning with the fact it's written with NodeJS and ending with the fact that it's STILL all "2D FLATTY FLATSO McFLATFACE".
 
 Because of this lack, I believe that open source development for POSIX systems (in particular, Linux) has been hampered, slowed down, discouraged, and so on.
 
